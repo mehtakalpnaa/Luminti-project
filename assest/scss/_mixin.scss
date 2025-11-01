@@ -1,5 +1,5 @@
-@import 'variables';
-
+$breakpoint-tablet: 768px;
+$breakpoint-mobile: 576px;
 
 @mixin tablet {
     @media (max-width: #{$breakpoint-tablet}) {
@@ -14,31 +14,8 @@
 }
 
 
-
 @mixin flex-between {
     display: flex;
     justify-content: space-between;
     align-items: center;
-}
-
-
-@mixin flex-center {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-@mixin card-shadow {
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-    transition: box-shadow 0.3s ease;
-
-    &:hover {
-        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
-    }
-}
-
-
-@mixin square($size) {
-    width: $size;
-    height: $size;
 }
