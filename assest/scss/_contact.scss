@@ -1,7 +1,7 @@
 .contact-section {
     padding: 100px 0;
     background-color: map-get($all-colors, "white");
-    font-family: $font-family-main;
+
 
     .contact-container {
         @include flex-between;
